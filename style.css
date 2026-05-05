@@ -2653,3 +2653,755 @@ img {
     font-size: var(--text-base); /* 16px */
   }
 }
+
+/* ============================================
+   SECTION 7: CONTACT STYLES (Info Only)
+   ============================================ */
+
+/* ---- Section Container ---- */
+.contact-section {
+  padding: var(--space-3xl) 0;
+  background-color: var(--soft); /* Soft cream background */
+}
+
+/* ---- Main Container ---- */
+.contact-container {
+  max-width: 900px; /* Narrower for info-only layout */
+  margin: 0 auto;
+  padding: 0 var(--space-lg);
+}
+
+/* ---- Header ---- */
+.contact-header {
+  text-align: center;
+  margin-bottom: var(--space-2xl);
+}
+
+.contact-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+
+  font-size: var(--text-base); /* 16px */
+  font-weight: 600;
+  color: var(--gold);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+
+  margin-bottom: var(--space-md);
+}
+
+.contact-badge i {
+  font-size: 0.9em;
+}
+
+.contact-title {
+  font-size: var(--text-3xl); /* 30px */
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--text);
+  margin-bottom: var(--space-sm);
+}
+
+.contact-subtitle {
+  font-size: var(--text-lg); /* 18px */
+  color: rgba(30, 27, 24, 0.65);
+  line-height: 1.6;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* ---- Contact Cards Grid (3 columns) ---- */
+.contact-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+  margin-bottom: var(--space-2xl);
+}
+
+/* Individual Contact Card */
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  padding: var(--space-xl) var(--space-md);
+
+  background-color: var(--white);
+  border-radius: var(--radius-lg);
+  border: 1.5px solid rgba(199, 163, 106, 0.12);
+
+  box-shadow: var(--shadow-sm);
+
+  text-decoration: none;
+  color: inherit;
+
+  transition:
+    transform var(--transition-base),
+    box-shadow var(--transition-base),
+    border-color var(--transition-base),
+    background-color var(--transition-base);
+}
+
+.contact-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+  border-color: rgba(199, 163, 106, 0.35);
+}
+
+/* WhatsApp Card Special Hover */
+.contact-card-wa:hover {
+  border-color: #25d366;
+  background-color: rgba(37, 211, 102, 0.03);
+}
+
+/* Icon Wrapper */
+.card-icon-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 64px;
+  height: 64px;
+  margin-bottom: var(--space-md);
+
+  border-radius: 50%;
+
+  font-size: var(--text-2xl); /* 24px */
+
+  transition:
+    transform var(--transition-fast),
+    background-color var(--transition-fast);
+}
+
+.contact-card:hover .card-icon-wrap {
+  transform: scale(1.08);
+}
+
+.card-icon-gold {
+  background-color: rgba(199, 163, 106, 0.12);
+  color: var(--gold);
+}
+
+.contact-card:hover .card-icon-gold {
+  background-color: var(--gold);
+  color: var(--white);
+}
+
+.card-icon-wa {
+  background-color: rgba(37, 211, 102, 0.12);
+  color: #25d366;
+}
+
+.contact-card-wa:hover .card-icon-wa {
+  background-color: #25d366;
+  color: var(--white);
+}
+
+/* Card Label */
+.card-label {
+  font-size: var(--text-base); /* 16px */
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: var(--space-xs);
+}
+
+/* Card Value (phone/email) */
+.card-value {
+  font-size: var(--text-base); /* 16px */
+  font-weight: 600;
+  color: var(--gold);
+  margin-bottom: var(--space-sm);
+  word-break: break-word;
+}
+
+/* Action Text */
+.card-action {
+  font-size: 0.875rem; /* ~14px acceptable for hint text */
+  font-weight: 500;
+  color: rgba(30, 27, 24, 0.45);
+
+  position: relative;
+}
+
+.contact-card:hover .card-action {
+  color: var(--gold);
+}
+
+/* Arrow indicator on hover */
+.card-action::after {
+  content: "→";
+  margin-left: 4px;
+  opacity: 0;
+  transform: translateX(-8px);
+  transition: all var(--transition-fast);
+  display: inline-block;
+}
+
+.contact-card:hover .card-action::after {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* ---- Location & Hours Block ---- */
+.contact-location-block {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+
+  padding: var(--space-xl);
+
+  background-color: var(--dark);
+  border-radius: var(--radius-lg);
+
+  margin-bottom: var(--space-2xl);
+}
+
+.location-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-md);
+}
+
+.location-main-icon {
+  font-size: var(--text-xl); /* 20px */
+  color: var(--gold);
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.location-details {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.location-details strong {
+  font-size: var(--text-base); /* 16px */
+  font-weight: 600;
+  color: var(--white);
+}
+
+.location-details span {
+  font-size: 0.9375rem; /* ~15px acceptable */
+  color: rgba(255, 255, 255, 0.55);
+}
+
+/* ---- Social Media Section ---- */
+.contact-social {
+  text-align: center;
+}
+
+.social-heading {
+  font-size: var(--text-base); /* 16px */
+  font-weight: 600;
+  color: rgba(30, 27, 24, 0.55);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: var(--space-md);
+}
+
+.social-links-row {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+
+.social-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+
+  padding: 0.75rem 1.5rem;
+
+  font-size: var(--text-base); /* 16px */
+  font-weight: 600;
+
+  color: var(--text);
+  background-color: var(--white);
+  border: 1.5px solid rgba(199, 163, 106, 0.25);
+  border-radius: var(--radius-full);
+
+  text-decoration: none;
+
+  transition: all var(--transition-fast);
+}
+
+.social-btn i {
+  font-size: 1em;
+  color: var(--gold);
+  transition: color var(--transition-fast);
+}
+
+.social-btn:hover {
+  background-color: var(--gold);
+  border-color: var(--gold);
+  color: var(--white);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.social-btn:hover i {
+  color: var(--white);
+}
+
+/* ============================================
+   CONTACT RESPONSIVE: TABLET (max-width: 1024px)
+   ============================================ */
+@media (max-width: 1024px) {
+  .contact-cards-grid {
+    gap: var(--space-md);
+  }
+
+  .card-icon-wrap {
+    width: 56px;
+    height: 56px;
+    font-size: var(--text-xl); /* 20px */
+  }
+}
+
+/* ============================================
+   CONTACT RESPONSIVE: MOBILE (max-width: 768px)
+   ============================================ */
+@media (max-width: 768px) {
+  .contact-section {
+    padding: var(--space-2xl) 0;
+  }
+
+  .contact-header {
+    margin-bottom: var(--space-xl);
+  }
+
+  .contact-title {
+    font-size: var(--text-2xl); /* 24px */
+  }
+
+  .contact-subtitle {
+    font-size: var(--text-base); /* 16px */
+  }
+
+  /* Stack cards vertically on mobile */
+  .contact-cards-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+  }
+
+  .contact-card {
+    flex-direction: row;
+    text-align: left;
+    padding: var(--space-md) var(--space-lg);
+    gap: var(--space-md);
+  }
+
+  .card-icon-wrap {
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+    margin-bottom: 0;
+  }
+
+  .card-value {
+    font-size: var(--text-base); /* 16px */
+  }
+
+  .card-action::after {
+    content: "";
+  } /* Hide arrow on mobile */
+
+  .contact-location-block {
+    padding: var(--space-lg);
+  }
+
+  .social-links-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .social-btn {
+    justify-content: center;
+  }
+}
+
+/* ============================================
+   CONTACT RESPONSIVE: SMALL MOBILE (max-width: 380px)
+   ============================================ */
+@media (max-width: 380px) {
+  .contact-title {
+    font-size: 1.75rem; /* 28px */
+  }
+
+  .contact-card {
+    padding: var(--space-md);
+  }
+
+  .card-icon-wrap {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    font-size: var(--text-lg); /* 18px */
+  }
+
+  .social-btn {
+    padding: 0.65rem 1.25rem;
+    font-size: var(--text-base); /* 16px */
+  }
+}
+
+/* ============================================
+   SECTION 8: FOOTER STYLES
+   ============================================ */
+
+/* ---- Footer Container ---- */
+.footer {
+  position: relative;
+  background-color: var(--dark); /* #151311 */
+  color: var(--soft-white); /* Soft white text */
+  padding-top: var(--space-3xl);
+}
+
+/* Define soft-white since it's not in root but specified in JSON */
+:root {
+  --soft-white: rgba(255, 255, 255, 0.88);
+}
+
+/* ---- Main Footer Area ---- */
+.footer-main {
+  padding-bottom: var(--space-2xl);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.footer-container {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 var(--space-lg);
+
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.2fr; /* Brand wider than others */
+  gap: var(--space-2xl);
+}
+
+/* ---- Column 1: Brand ---- */
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.footer-logo {
+  display: inline-flex;
+  flex-direction: column;
+  line-height: 1.2;
+  width: fit-content;
+  text-decoration: none;
+
+  transition: opacity var(--transition-fast);
+}
+
+.footer-logo:hover {
+  opacity: 0.85;
+}
+
+.footer-logo-text {
+  font-size: var(--text-xl); /* 20px */
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: -0.01em;
+}
+
+.footer-logo-accent {
+  font-size: var(--text-base); /* 16px */
+  font-weight: 400;
+  color: var(--gold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.footer-tagline {
+  font-size: var(--text-base); /* 16px */
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.5);
+  line-height: 1.6;
+  margin-top: var(--space-sm);
+  max-width: 280px;
+}
+
+/* Social Icons Row */
+.footer-social {
+  display: flex;
+  gap: var(--space-sm);
+  margin-top: var(--space-md);
+}
+
+.footer-social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 42px;
+  height: 42px;
+
+  background-color: rgba(255, 255, 255, 0.06);
+  border-radius: var(--radius-md);
+
+  font-size: var(--text-base); /* 16px */
+  color: rgba(255, 255, 255, 0.65);
+
+  transition: all var(--transition-fast);
+}
+
+.footer-social-link:hover {
+  background-color: var(--gold);
+  color: var(--dark);
+  transform: translateY(-3px);
+}
+
+/* ---- Column Headings ---- */
+.footer-heading {
+  font-size: var(--text-base); /* 16px */
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: var(--space-lg);
+
+  position: relative;
+  padding-bottom: var(--space-sm);
+}
+
+/* Decorative underline under heading */
+.footer-heading::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 24px;
+  height: 2px;
+  background-color: var(--gold);
+}
+
+/* ---- Link Lists ---- */
+.footer-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.footer-link {
+  font-size: var(--text-base); /* 16px */
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.55);
+  text-decoration: none;
+
+  display: inline-flex;
+  align-items: center;
+
+  transition: all var(--transition-fast);
+
+  position: relative;
+  padding-left: 0;
+}
+
+.footer-link::before {
+  content: "→";
+  position: absolute;
+  left: -16px;
+  opacity: 0;
+  transform: translateX(-8px);
+
+  font-size: 0.85em;
+  color: var(--gold);
+
+  transition: all var(--transition-fast);
+}
+
+.footer-link:hover {
+  color: var(--white);
+  padding-left: 20px;
+}
+
+.footer-link:hover::before {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* ---- Contact Info List ---- */
+.footer-contact-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.footer-contact-link,
+.footer-contact-static {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+
+  font-size: var(--text-base); /* 16px */
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.55);
+  text-decoration: none;
+
+  transition: color var(--transition-fast);
+}
+
+.footer-contact-link:hover {
+  color: var(--gold);
+}
+
+.footer-contact-link i,
+.footer-contact-static i {
+  font-size: 0.9em;
+  color: var(--gold);
+  width: 18px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+/* ---- Bottom Bar ---- */
+.footer-bottom {
+  padding: var(--space-lg) 0;
+}
+
+.footer-bottom .footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+.footer-copyright {
+  font-size: var(--text-base); /* 16px */
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.4);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.footer-copyright i {
+  color: #e74c3c;
+  font-size: 0.85em;
+}
+
+.footer-craft {
+  font-size: var(--text-base); /* 16px */
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.35);
+  font-style: italic;
+}
+
+/* ============================================
+   FOOTER RESPONSIVE: TABLET (max-width: 1024px)
+   ============================================ */
+@media (max-width: 1024px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-xl);
+  }
+
+  .footer-brand {
+    grid-column: span 2; /* Brand spans full top row */
+  }
+}
+
+/* ============================================
+   FOOTER RESPONSIVE: MOBILE (max-width: 768px)
+   ============================================ */
+@media (max-width: 768px) {
+  .footer {
+    padding-top: var(--space-2xl);
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr; /* Single column stack */
+    gap: var(--space-xl);
+    text-align: center;
+  }
+
+  .footer-brand {
+    grid-column: auto;
+    align-items: center;
+  }
+
+  .footer-tagline {
+    text-align: center;
+  }
+
+  .footer-social {
+    justify-content: center;
+  }
+
+  .footer-heading {
+    text-align: center;
+  }
+
+  .footer-heading::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .footer-links {
+    align-items: center;
+  }
+
+  .footer-link {
+    justify-content: center;
+  }
+
+  .footer-link::before {
+    display: none; /* Hide arrow on mobile */
+  }
+
+  .footer-link:hover {
+    padding-left: 0;
+    color: var(--gold);
+  }
+
+  .footer-contact-list {
+    align-items: center;
+  }
+
+  .footer-contact-link,
+  .footer-contact-static {
+    justify-content: center;
+  }
+
+  .footer-bottom .footer-container {
+    flex-direction: column;
+    text-align: center;
+    gap: var(--space-sm);
+  }
+}
+
+/* ============================================
+   FOOTER RESPONSIVE: SMALL MOBILE (max-width: 380px)
+   ============================================ */
+@media (max-width: 380px) {
+  .footer-logo-text {
+    font-size: var(--text-lg); /* 18px */
+  }
+
+  .footer-logo-accent {
+    font-size: 0.875rem; /* ~14px acceptable for accent */
+  }
+
+  .footer-heading {
+    font-size: var(--text-base); /* 16px */
+  }
+
+  .footer-copyright,
+  .footer-craft {
+    font-size: 0.9375rem; /* ~15px acceptable */
+  }
+
+  .footer-social-link {
+    width: 38px;
+    height: 38px;
+  }
+}
