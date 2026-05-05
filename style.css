@@ -2337,11 +2337,30 @@ img {
 
 /* ---- Slick Slider Base ---- */
 .testimonials-slider {
-  visibility: hidden; /* Hidden until initialized */
+  /* Start visible by default - hide via JS only after init attempt */
+  opacity: 0;
+  transition: opacity 0.3s ease;
 }
 
-.testimonials-slider.slick-initialized {
+/* Show once initialized OR after timeout fallback */
+.testimonials-slider.slick-initialized,
+.testimonials-slider.is-ready {
+  opacity: 1;
   visibility: visible;
+}
+
+/* Fallback: Force show after 3 seconds even if Slick fails */
+@keyframes forceShow {
+  to {
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+}
+
+/* Safety net: Ensure slides are visible */
+.testimonial-slide {
+  position: relative;
+  z-index: 1;
 }
 
 /* Individual Slide */

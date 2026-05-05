@@ -418,7 +418,6 @@ document.addEventListener("DOMContentLoaded", function () {
   // ==========================================
   // 11. PORTFOLIO SECTION: SLICK SLIDER
   // Full-width carousel with autoplay & navigation
-  // Requires jQuery + Slick Slider (loaded via CDN)
   // ==========================================
 
   function initPortfolioSlider() {
@@ -426,141 +425,200 @@ document.addEventListener("DOMContentLoaded", function () {
     var $prevBtn = $("#portfolioPrev");
     var $nextBtn = $("#portfolioNext");
 
-    if (!$slider.length || typeof $.fn.slick === "undefined") {
-      console.warn("Portfolio slider: Slick not loaded or element missing");
+    // Guard check
+    if (!$slider.length) {
+      console.warn("Portfolio slider: Element not found");
       return;
     }
 
-    $slider.slick({
-      slidesToShow: 1,
-      slidesToScroll: 1,
-      autoplay: true,
-      autoplaySpeed: 4500,
-      pauseOnHover: true,
-      arrows: true,
-      prevArrow: $prevBtn,
-      nextArrow: $nextBtn,
-      dots: true,
-      fade: true,
-      cssEase: "ease-in-out",
-      speed: 800,
-      lazyLoad: "progressive",
-      accessibility: true,
-      ariaLabel: "Wedding Portfolio Gallery",
-      responsive: [
-        {
-          breakpoint: 768,
-          settings: {
-            fade: false,
-            speed: 400,
-            autoplaySpeed: 3500,
-            arrows: false,
-            dots: true,
-            adaptiveHeight: true,
-          },
-        },
-        {
-          breakpoint: 480,
-          settings: {
-            slidesToShow: 1,
-            slidesToScroll: 1,
-            dots: true,
-            arrows: false,
-          },
-        },
-      ],
-    });
+    // Check if jQuery/Slick available
+    if (typeof $().slick !== "function") {
+      console.warn(
+        "Portfolio slider: Slick not available, showing static content",
+      );
+      $slider.addClass("is-ready").css({ opacity: 1, visibility: "visible" });
+      return;
+    }
 
-    console.log(
-      "%c✓ Portfolio Slider Initialized",
-      "color: #c7a36a; font-weight: bold;",
-    );
-  }
+    try {
+      $slider.slick({
+        slidesToShow: 1,
+        slidesToScroll: 1,
+        autoplay: true,
+        autoplaySpeed: 4500,
+        pauseOnHover: true,
+        arrows: true,
+        prevArrow: $prevBtn,
+        nextArrow: $nextBtn,
+        dots: true,
+        fade: true,
+        cssEase: "ease-in-out",
+        speed: 800,
+        lazyLoad: "progressive",
+        accessibility: true,
+        ariaLabel: "Wedding Portfolio Gallery",
+        responsive: [
+          {
+            breakpoint: 768,
+            settings: {
+              fade: false,
+              speed: 400,
+              autoplaySpeed: 3500,
+              arrows: false,
+              dots: true,
+              adaptiveHeight: true,
+            },
+          },
+          {
+            breakpoint: 480,
+            settings: {
+              slidesToShow: 1,
+              slidesToScroll: 1,
+              dots: true,
+              arrows: false,
+            },
+          },
+        ],
+      });
 
-  // Initialize portfolio slider
-  if (typeof jQuery !== "undefined" && typeof $.fn.slick !== "undefined") {
-    initPortfolioSlider();
-  } else {
-    $(document).ready(initPortfolioSlider);
+      console.log(
+        "%c✓ Portfolio Slider Initialized",
+        "color: #c7a36a; font-weight: bold;",
+      );
+    } catch (err) {
+      console.error("Portfolio slider error:", err);
+      $slider.addClass("is-ready").css({ opacity: 1, visibility: "visible" });
+    }
   }
 
   // ==========================================
   // 12. TESTIMONIALS SECTION: SLICK SLIDER
-  // 3 cards on desktop, 2 on tablet, 1 on mobile
-  // Requires jQuery + Slick Slider
+  // 3 cards desktop, 2 tablet, 1 mobile
   // ==========================================
 
   function initTestimonialsSlider() {
     var $slider = $("#testimonialsSlider");
 
-    if (!$slider.length || typeof $.fn.slick === "undefined") {
-      console.warn("Testimonials slider: Slick not loaded or element missing");
+    // Guard check
+    if (!$slider.length) {
+      console.warn("Testimonials slider: Element not found");
       return;
     }
 
-    $slider.slick({
-      slidesToShow: 3,
-      slidesToScroll: 1,
-      rows: 0,
-      autoplay: true,
-      autoplaySpeed: 5000,
-      pauseOnHover: true,
-      pauseOnDotsHover: true,
-      arrows: false,
-      dots: true,
-      fade: false,
-      cssEase: "ease-out",
-      speed: 600,
-      accessibility: true,
-      ariaLabel: "Client Testimonials",
-      centerMode: false,
-      centerPadding: "0px",
-      adaptiveHeight: false,
-      infinite: true,
-      responsive: [
-        {
-          breakpoint: 1024,
-          settings: {
-            slidesToShow: 2,
-            slidesToScroll: 1,
-            speed: 500,
-            autoplaySpeed: 4500,
-            adaptiveHeight: true,
-          },
-        },
-        {
-          breakpoint: 768,
-          settings: {
-            slidesToShow: 1,
-            slidesToScroll: 1,
-            speed: 400,
-            autoplaySpeed: 4000,
-            centerMode: true,
-            centerPadding: "20px",
-          },
-        },
-        {
-          breakpoint: 480,
-          settings: {
-            slidesToShow: 1,
-            centerMode: false,
-            centerPadding: "0px",
-          },
-        },
-      ],
-    });
+    // Show immediately as fallback (will be hidden again by slick if it works)
+    $slider.css({ opacity: 0 });
 
-    console.log(
-      "%c✓ Testimonials Slider Initialized (3-col desktop)",
-      "color: #c7a36a; font-weight: bold;",
-    );
+    // Check if jQuery/Slick available
+    if (typeof $().slick !== "function") {
+      console.warn(
+        "Testimonials slider: Slick not available, showing static grid",
+      );
+      $slider.addClass("is-ready").css({ opacity: 1, visibility: "visible" });
+      return;
+    }
+
+    try {
+      $slider.slick({
+        slidesToShow: 3,
+        slidesToScroll: 1,
+        rows: 0,
+        autoplay: true,
+        autoplaySpeed: 5000,
+        pauseOnHover: true,
+        pauseOnDotsHover: true,
+        arrows: false,
+        dots: true,
+        fade: false,
+        cssEase: "ease-out",
+        speed: 600,
+        accessibility: true,
+        ariaLabel: "Client Testimonials",
+        centerMode: false,
+        centerPadding: "0px",
+        adaptiveHeight: false,
+        infinite: true,
+        responsive: [
+          {
+            breakpoint: 1024,
+            settings: {
+              slidesToShow: 2,
+              slidesToScroll: 1,
+              speed: 500,
+              autoplaySpeed: 4500,
+              adaptiveHeight: true,
+            },
+          },
+          {
+            breakpoint: 768,
+            settings: {
+              slidesToShow: 1,
+              slidesToScroll: 1,
+              speed: 400,
+              autoplaySpeed: 4000,
+              centerMode: true,
+              centerPadding: "20px",
+            },
+          },
+          {
+            breakpoint: 480,
+            settings: {
+              slidesToShow: 1,
+              centerMode: false,
+              centerPadding: "0px",
+            },
+          },
+        ],
+      });
+
+      console.log(
+        "%c✓ Testimonials Slider Initialized",
+        "color: #c7a36a; font-weight: bold;",
+      );
+    } catch (err) {
+      console.error("Testimonials slider error:", err);
+      $slider.addClass("is-ready").css({ opacity: 1, visibility: "visible" });
+    }
   }
 
-  // Initialize testimonials slider
-  if (typeof jQuery !== "undefined" && typeof $.fn.slick !== "undefined") {
-    initTestimonialsSlider();
+  // ==========================================
+  // SLIDER INITIALIZATION SEQUENCE
+  // Ensures proper load order with fallbacks
+  // ==========================================
+
+  function initializeAllSliders() {
+    // Small delay to ensure DOM + CDN scripts are ready
+    setTimeout(function () {
+      initPortfolioSlider();
+      initTestimonialsSlider();
+    }, 100);
+
+    // Fallback: Force show after 3 seconds if still hidden
+    setTimeout(function () {
+      $(".testimonials-slider, .portfolio-slider").each(function () {
+        if (!$(this).hasClass("slick-initialized")) {
+          $(this)
+            .addClass("is-ready")
+            .css({ opacity: 1, visibility: "visible" });
+          console.log("%c⚠️ Slider fallback activated", "color: #f39c12;");
+        }
+      });
+    }, 3000);
+  }
+
+  // Initialize based on jQuery availability
+  if (typeof jQuery !== "undefined") {
+    initializeAllSliders();
   } else {
-    $(document).ready(initTestimonialsSlider);
+    // Wait for jQuery to load
+    document.addEventListener("DOMContentLoaded", function () {
+      // Try again after DOM ready
+      if (typeof jQuery !== "undefined") {
+        initializeAllSliders();
+      } else {
+        // Final fallback: wait for window load
+        window.addEventListener("load", initializeAllSliders);
+      }
+    });
   }
 
   // ==========================================
