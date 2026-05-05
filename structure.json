@@ -1,0 +1,367 @@
+{
+    "website": {
+        "niche": "Wedding Photography & Full-Service Wedding Planning",
+        "sections": [
+            {
+                "id": 1,
+                "name": "navbar",
+                "type": "navigation",
+                "content": {
+                    "logo": "Eternal Essence Weddings",
+                    "links": [
+                        {
+                            "label": "Home",
+                            "href": "#hero"
+                        },
+                        {
+                            "label": "About",
+                            "href": "#about"
+                        },
+                        {
+                            "label": "Services",
+                            "href": "#services"
+                        },
+                        {
+                            "label": "Portfolio",
+                            "href": "#portfolio"
+                        },
+                        {
+                            "label": "Testimonials",
+                            "href": "#testimonials"
+                        },
+                        {
+                            "label": "Contact",
+                            "href": "#contact"
+                        }
+                    ],
+                    "cta_button": {
+                        "label": "Book Consultation",
+                        "href": "#contact",
+                        "style": "primary"
+                    }
+                },
+                "behaviour": {
+                    "sticky": true,
+                    "scroll_effect": "blur on scroll",
+                    "mobile_hamburger": true
+                }
+            },
+            {
+                "id": 2,
+                "name": "hero",
+                "type": "hero",
+                "content": {
+                    "headline": "Capturing Timeless Love Stories",
+                    "subheadline": "Elegant wedding photography & bespoke planning services across Sri Lanka. Let us preserve your most precious moments with artistry and heart.",
+                    "cta_primary": {
+                        "label": "View Our Portfolio",
+                        "href": "#portfolio",
+                        "style": "primary"
+                    },
+                    "cta_secondary": {
+                        "label": "Get in Touch",
+                        "href": "#contact",
+                        "style": "outline"
+                    },
+                    "image": "https://example.com/hero-couple-sunset.jpg",
+                    "background_overlay": "dark-gradient"
+                },
+                "layout": "two-column",
+                "animation": {
+                    "entrance": "fade-in-up",
+                    "text_delay": 200
+                }
+            },
+            {
+                "id": 3,
+                "name": "about",
+                "type": "text",
+                "content": {
+                    "title": "About Eternal Essence",
+                    "body": "Based in Sri Lanka, we specialize in creating romantic, authentic wedding experiences. From intimate ceremonies to grand celebrations, our team brings passion, professionalism, and a keen eye for detail to every moment we capture. With partnerships in videography, bridal beauty, and floral design, we offer a seamless, full-service approach to your special day.",
+                    "signature": "— The Eternal Essence Team",
+                    "image": "https://example.com/team-photo.jpg"
+                },
+                "layout": "image-right",
+                "style": {
+                    "background": "soft-cream",
+                    "typography": "serif-headings"
+                }
+            },
+            {
+                "id": 4,
+                "name": "services",
+                "type": "cards",
+                "content": {
+                    "title": "Our Services",
+                    "subtitle": "Curated offerings to bring your wedding vision to life",
+                    "cards": [
+                        {
+                            "icon": "camera",
+                            "title": "Wedding Photography",
+                            "description": "Professional coverage with a focus on candid moments, golden-hour portraits, and timeless editorial style.",
+                            "features": [
+                                "Pre-wedding shoots",
+                                "Full-day coverage",
+                                "High-res digital gallery",
+                                "Print-ready edits"
+                            ]
+                        },
+                        {
+                            "icon": "video",
+                            "title": "Videography",
+                            "description": "Cinematic wedding films in partnership with Pandora Weddings Films — storytelling that moves you.",
+                            "features": [
+                                "Highlight reels",
+                                "Full ceremony edit",
+                                "Drone footage",
+                                "Same-day teaser"
+                            ]
+                        },
+                        {
+                            "icon": "sparkles",
+                            "title": "Hair & Makeup",
+                            "description": "Bridal beauty services by acclaimed artists Madusha De Silva & Piyumi Wathsala.",
+                            "features": [
+                                "Trial sessions",
+                                "On-location service",
+                                "Natural & glam styles",
+                                "Bridal party packages"
+                            ]
+                        },
+                        {
+                            "icon": "flower",
+                            "title": "Floral Design",
+                            "description": "Bespoke arrangements for bouquets, ceremony arches, and reception décor.",
+                            "features": [
+                                "Seasonal blooms",
+                                "Custom color palettes",
+                                "Sustainable sourcing",
+                                "Setup & styling"
+                            ]
+                        }
+                    ]
+                },
+                "layout": "grid-4",
+                "interaction": {
+                    "hover_effect": "lift-shadow",
+                    "click_action": "expand-details-modal"
+                }
+            },
+            {
+                "id": 5,
+                "name": "portfolio",
+                "type": "slider",
+                "content": {
+                    "title": "Recent Weddings",
+                    "subtitle": "A glimpse into love stories we've been honored to capture",
+                    "items": [
+                        {
+                            "image": "https://example.com/wedding-1.jpg",
+                            "title": "Kandy Heritage Wedding",
+                            "date": "March 2025",
+                            "tags": [
+                                "outdoor",
+                                "traditional",
+                                "golden-hour"
+                            ]
+                        },
+                        {
+                            "image": "https://example.com/wedding-2.jpg",
+                            "title": "Galle Fort Beach Ceremony",
+                            "date": "January 2025",
+                            "tags": [
+                                "beach",
+                                "sunset",
+                                "intimate"
+                            ]
+                        },
+                        {
+                            "image": "https://example.com/wedding-3.jpg",
+                            "title": "Colombo Grand Ballroom",
+                            "date": "December 2024",
+                            "tags": [
+                                "luxury",
+                                "indoor",
+                                "cultural"
+                            ]
+                        },
+                        {
+                            "image": "https://example.com/wedding-4.jpg",
+                            "title": "Ella Mountain Elopement",
+                            "date": "February 2025",
+                            "tags": [
+                                "adventure",
+                                "nature",
+                                "minimalist"
+                            ]
+                        }
+                    ],
+                    "cta": {
+                        "label": "Explore Full Gallery",
+                        "href": "/portfolio",
+                        "style": "text-link"
+                    }
+                },
+                "layout": "full-width-carousel",
+                "behaviour": {
+                    "autoplay": true,
+                    "pause_on_hover": true,
+                    "navigation": "arrows+dots",
+                    "lazy_load": true
+                }
+            },
+            {
+                "id": 6,
+                "name": "testimonials",
+                "type": "slider",
+                "content": {
+                    "title": "Kind Words from Couples",
+                    "items": [
+                        {
+                            "quote": "Eternal Essence captured our day exactly as we dreamed — emotional, elegant, and utterly unforgettable. Every photo feels like a piece of art.",
+                            "author": "Nimasha & Dilan",
+                            "wedding_date": "Nov 2024",
+                            "avatar": "https://example.com/avatar-1.jpg"
+                        },
+                        {
+                            "quote": "From makeup to final photos, the entire team was professional, warm, and incredibly talented. Highly recommend for Sri Lankan weddings!",
+                            "author": "Tharini & Roshan",
+                            "wedding_date": "Feb 2025",
+                            "avatar": "https://example.com/avatar-2.jpg"
+                        },
+                        {
+                            "quote": "They made us feel so comfortable in front of the camera. The candid shots are our absolute favorites — pure joy, perfectly framed.",
+                            "author": "Sachini & Kavinda",
+                            "wedding_date": "Jan 2025",
+                            "avatar": "https://example.com/avatar-3.jpg"
+                        }
+                    ]
+                },
+                "layout": "centered-quote",
+                "style": {
+                    "background": "soft-blur-overlay",
+                    "quote_icon": true
+                }
+            },
+            {
+                "id": 7,
+                "name": "contact",
+                "type": "form",
+                "content": {
+                    "title": "Let's Create Something Beautiful",
+                    "subtitle": "Bookings now open for 2025/2026. Reach out to schedule your consultation.",
+                    "form_fields": [
+                        {
+                            "name": "name",
+                            "label": "Your Name",
+                            "type": "text",
+                            "required": true
+                        },
+                        {
+                            "name": "email",
+                            "label": "Email Address",
+                            "type": "email",
+                            "required": true
+                        },
+                        {
+                            "name": "phone",
+                            "label": "Phone / WhatsApp",
+                            "type": "tel",
+                            "required": true,
+                            "placeholder": "078 XXX XXXX"
+                        },
+                        {
+                            "name": "wedding_date",
+                            "label": "Estimated Wedding Date",
+                            "type": "date",
+                            "required": false
+                        },
+                        {
+                            "name": "services",
+                            "label": "Services Interested In",
+                            "type": "checkbox-group",
+                            "options": [
+                                "Photography",
+                                "Videography",
+                                "Hair & Makeup",
+                                "Floral Design",
+                                "Full Planning"
+                            ]
+                        },
+                        {
+                            "name": "message",
+                            "label": "Tell Us About Your Vision",
+                            "type": "textarea",
+                            "required": false,
+                            "rows": 4
+                        }
+                    ],
+                    "submit_button": {
+                        "label": "Send Inquiry",
+                        "style": "primary-gradient"
+                    },
+                    "contact_info": {
+                        "phone": "078 622 33 69",
+                        "whatsapp": "https://wa.me/94786223369",
+                        "email": "hello@eternalessenceweddings.lk",
+                        "social": {
+                            "facebook": "https://web.facebook.com/p/Eternal-Essence-Weddings-61561419491930/",
+                            "instagram": "https://www.instagram.com/eternal_essence_weddings",
+                            "tiktok": "https://www.tiktok.com/@eternalessenceweddings"
+                        }
+                    }
+                },
+                "layout": "split-form-info",
+                "validation": {
+                    "real_time": true,
+                    "success_message": "Thank you! We'll be in touch within 24 hours.",
+                    "spam_protection": "honeypot+recaptcha"
+                }
+            },
+            {
+                "id": 8,
+                "name": "footer",
+                "type": "navigation",
+                "content": {
+                    "logo": "Eternal Essence Weddings",
+                    "tagline": "Timeless moments, eternally captured.",
+                    "links": [
+                        {
+                            "label": "Privacy Policy",
+                            "href": "/privacy"
+                        },
+                        {
+                            "label": "Terms of Service",
+                            "href": "/terms"
+                        },
+                        {
+                            "label": "FAQ",
+                            "href": "/faq"
+                        }
+                    ],
+                    "social_icons": [
+                        {
+                            "platform": "facebook",
+                            "href": "https://web.facebook.com/p/Eternal-Essence-Weddings-61561419491930/"
+                        },
+                        {
+                            "platform": "instagram",
+                            "href": "https://www.instagram.com/eternal_essence_weddings"
+                        },
+                        {
+                            "platform": "tiktok",
+                            "href": "https://www.tiktok.com/@eternalessenceweddings"
+                        }
+                    ],
+                    "copyright": "© 2026 Eternal Essence Weddings. All rights reserved. Crafted with love in Sri Lanka."
+                },
+                "layout": "multi-column",
+                "style": {
+                    "background": "dark-charcoal",
+                    "text_color": "soft-white"
+                }
+            }
+        ]
+    }
+}

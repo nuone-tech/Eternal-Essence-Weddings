@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eternal Essence Weddings | Wedding Photography & Planning</title>
+  <meta name="description" content="Elegant wedding photography & bespoke planning services across Sri Lanka">
+
+  <!-- Google Fonts - Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- AOS - Animate On Scroll -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+  <!-- Slick Slider CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.css">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ============================================
+         SECTION 1: NAVBAR
+         - Sticky navigation with blur on scroll
+         - Mobile hamburger menu
+         - CTA button for booking
+    ============================================ -->
+  <nav id="navbar" class="navbar" role="navigation" aria-label="Main Navigation">
+    <div class="navbar-container">
+      <!-- Logo / Brand -->
+      <a href="#hero" class="navbar-logo" aria-label="Eternal Essence Weddings - Go to top">
+        <span class="logo-text">Eternal Essence</span>
+        <span class="logo-accent">Weddings</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <ul class="navbar-menu" id="navMenu" role="menubar">
+
+        <!-- Mobile Close Button (X) - Hidden on Desktop via CSS -->
+        <li class="mobile-close-wrapper" role="none">
+          <button class="mobile-close-btn" id="mobileCloseBtn" aria-label="Close navigation menu" type="button">
+            <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+          </button>
+        </li>
+
+        <!-- Navigation Links -->
+        <li role="none"><a href="#hero" class="nav-link active" role="menuitem">Home</a></li>
+        <li role="none"><a href="#about" class="nav-link" role="menuitem">About</a></li>
+        <li role="none"><a href="#services" class="nav-link" role="menuitem">Services</a></li>
+        <li role="none"><a href="#portfolio" class="nav-link" role="menuitem">Portfolio</a></li>
+        <li role="none"><a href="#testimonials" class="nav-link" role="menuitem">Testimonials</a></li>
+        <li role="none"><a href="#contact" class="nav-link" role="menuitem">Contact</a></li>
+
+        <!-- Mobile CTA Button - Hidden on Desktop via CSS -->
+        <li class="mobile-nav-cta-wrapper" role="none">
+          <a href="#contact" class="btn btn-primary mobile-nav-cta" role="menuitem">
+            <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+            Book Consultation
+          </a>
+        </li>
+      </ul>
+
+      <!-- CTA Button + Hamburger Wrapper -->
+      <div class="navbar-actions">
+        <!-- Book Consultation CTA (Desktop Only) -->
+        <a href="#contact" class="btn btn-primary nav-cta-desktop" aria-label="Book a consultation">
+          <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+          Book Consultation
+        </a>
+
+        <!-- Mobile Hamburger Toggle -->
+        <button class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation menu" aria-expanded="false"
+          aria-controls="navMenu" type="button">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-overlay" id="mobileOverlay" aria-hidden="true"></div>
+  </nav>
+
+  <!-- ============================================
+     SECTION 2: HERO
+     - Two-column layout (text + image)
+     - Dark gradient overlay background
+     - AOS fade-in-up animations
+============================================ -->
+  <section id="hero" class="hero-section">
+
+    <!-- Background Image Layer -->
+    <div class="hero-bg" aria-hidden="true">
+      <!-- Replace src with actual image URL when provided -->
+      <img src="./assets/hero-bg.webp" alt="" class="hero-bg-image">
+      <!-- Dark Gradient Overlay -->
+      <div class="hero-overlay"></div>
+    </div>
+
+    <!-- Content Container -->
+    <div class="hero-container">
+
+      <!-- Left Column: Text Content -->
+      <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+
+        <!-- Headline -->
+        <h1 class="hero-headline">
+          Capturing Timeless<br>
+          <span class="hero-headline-accent">Love Stories</span>
+        </h1>
+
+        <!-- Subheadline / Description -->
+        <p class="hero-subheadline">
+          Elegant wedding photography & bespoke planning services across Sri Lanka.
+          Let us preserve your most precious moments with artistry and heart.
+        </p>
+
+        <!-- CTA Buttons Group -->
+        <div class="hero-ctas" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+
+          <!-- Primary CTA -->
+          <a href="#portfolio" class="btn btn-primary btn-lg hero-cta-primary">
+            <i class="fa-solid fa-images" aria-hidden="true"></i>
+            View Our Portfolio
+          </a>
+
+          <!-- Secondary Outline CTA -->
+          <a href="#contact" class="btn btn-outline btn-lg hero-cta-secondary">
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+            Get in Touch
+          </a>
+        </div>
+
+        <!-- Trust Indicators (optional micro-copy) -->
+        <div class="hero-trust" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+          <span class="trust-item">
+            <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+            Award-Winning
+          </span>
+          <span class="trust-divider" aria-hidden="true">|</span>
+          <span class="trust-item">
+            <i class="fa-solid fa-heart" aria-hidden="true"></i>
+            500+ Couples
+          </span>
+          <span class="trust-divider" aria-hidden="true">|</span>
+          <span class="trust-item">
+            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+            Sri Lanka
+          </span>
+        </div>
+      </div>
+
+      <!-- Right Column: Decorative / Image Element (optional) -->
+      <div class="hero-visual" data-aos="fade-left" data-aos-duration="1200" data-aos-delay="300" aria-hidden="true">
+        <div class="hero-visual-frame">
+          <img src="./assets/hero.webp" alt="Romantic wedding couple at golden hour in Sri Lanka"
+            class="hero-visual-image">
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="hero-scroll-indicator" aria-hidden="true">
+      <span class="scroll-text">Scroll</span>
+      <span class="scroll-line"></span>
+    </div>
+  </section>
+
+  <!-- ============================================
+     SECTION 3: ABOUT
+     - Image-right layout
+     - Soft cream background
+     - Serif-style headings
+============================================ -->
+  <section id="about" class="about-section">
+
+    <div class="about-container">
+
+      <!-- Left Column: Text Content -->
+      <div class="about-content" data-aos="fade-right" data-aos-duration="1000">
+
+        <!-- Section Label / Badge -->
+        <span class="about-badge">
+          <i class="fa-solid fa-sparkles" aria-hidden="true"></i>
+          Our Story
+        </span>
+
+        <!-- Title -->
+        <h2 class="about-title">About Eternal Essence</h2>
+
+        <!-- Body Text -->
+        <div class="about-body">
+          <p>
+            Based in Sri Lanka, we specialize in creating romantic, authentic wedding
+            experiences. From intimate ceremonies to grand celebrations, our team brings
+            passion, professionalism, and a keen eye for detail to every moment we capture.
+          </p>
+          <p>
+            With partnerships in videography, bridal beauty, and floral design, we offer
+            a seamless, full-service approach to your special day.
+          </p>
+        </div>
+
+        <!-- Signature -->
+        <p class="about-signature">
+          <i class="fa-solid fa-feather-pointed" aria-hidden="true"></i>
+          The Eternal Essence Team
+        </p>
+
+        <!-- Quick Stats / Highlights -->
+        <div class="about-stats" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+          <div class="stat-item">
+            <span class="stat-number">8+</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">500+</span>
+            <span class="stat-label">Weddings Captured</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">100%</span>
+            <span class="stat-label">Client Satisfaction</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Image -->
+      <div class="about-image-wrapper" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+
+        <!-- Main Image Frame -->
+        <div class="about-image-frame">
+          <img src="./assets/about-image.webp"
+            alt="Eternal Essence Weddings team capturing a beautiful Sri Lankan wedding moment" class="about-image">
+
+          <!-- Decorative accent element -->
+          <div class="about-image-accent" aria-hidden="true"></div>
+        </div>
+
+        <!-- Floating experience badge -->
+        <div class="about-floating-badge" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="600">
+          <i class="fa-solid fa-camera-retro" aria-hidden="true"></i>
+          <span>Since 2017</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Decorative bottom wave/shape -->
+    <div class="about-decoration" aria-hidden="true"></div>
+  </section>
+
+  <!-- ============================================
+     SECTION 4: SERVICES
+     - 4-card grid layout
+     - Hover lift + shadow effect
+     - Click to expand modal with details
+============================================ -->
+  <section id="services" class="services-section">
+
+    <!-- Section Header -->
+    <div class="services-header" data-aos="fade-up">
+      <span class="services-badge">
+        <i class="fa-solid fa-gem" aria-hidden="true"></i>
+        What We Offer
+      </span>
+      <h2 class="services-title">Our Services</h2>
+      <p class="services-subtitle">Curated offerings to bring your wedding vision to life</p>
+    </div>
+
+    <!-- Services Grid -->
+    <div class="services-grid">
+
+      <!-- Card 1: Wedding Photography -->
+      <article class="service-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="card-icon-wrapper">
+          <i class="fa-solid fa-camera service-card-icon" aria-hidden="true"></i>
+        </div>
+        <h3 class="card-title">Wedding Photography</h3>
+        <p class="card-description">
+          Professional coverage with a focus on candid moments, golden-hour portraits,
+          and timeless editorial style.
+        </p>
+        <ul class="card-features" aria-label="Photography features">
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Pre-wedding shoots</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Full-day coverage</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> High-res digital gallery</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Print-ready edits</li>
+        </ul>
+        <button class="card-expand-btn" aria-label="Learn more about Wedding Photography" data-service="photography"
+          type="button">
+          <span>Learn More</span>
+          <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </button>
+      </article>
+
+      <!-- Card 2: Videography -->
+      <article class="service-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="card-icon-wrapper">
+          <i class="fa-solid fa-video service-card-icon" aria-hidden="true"></i>
+        </div>
+        <h3 class="card-title">Videography</h3>
+        <p class="card-description">
+          Cinematic wedding films in partnership with Pandora Weddings Films —
+          storytelling that moves you.
+        </p>
+        <ul class="card-features" aria-label="Videography features">
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Highlight reels</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Full ceremony edit</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Drone footage</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Same-day teaser</li>
+        </ul>
+        <button class="card-expand-btn" aria-label="Learn more about Videography" data-service="videography"
+          type="button">
+          <span>Learn More</span>
+          <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </button>
+      </article>
+
+      <!-- Card 3: Hair & Makeup -->
+      <article class="service-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="card-icon-wrapper">
+          <i class="fa-solid fa-wand-magic-sparkles service-card-icon" aria-hidden="true"></i>
+        </div>
+        <h3 class="card-title">Hair & Makeup</h3>
+        <p class="card-description">
+          Bridal beauty services by acclaimed artists Madusha De Silva & Piyumi Wathsala.
+        </p>
+        <ul class="card-features" aria-label="Hair and makeup features">
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Trial sessions</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> On-location service</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Natural & glam styles</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Bridal party packages</li>
+        </ul>
+        <button class="card-expand-btn" aria-label="Learn more about Hair & Makeup services" data-service="makeup"
+          type="button">
+          <span>Learn More</span>
+          <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </button>
+      </article>
+
+      <!-- Card 4: Floral Design -->
+      <article class="service-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="card-icon-wrapper">
+          <i class="fa-solid fa-seedling service-card-icon" aria-hidden="true"></i>
+        </div>
+        <h3 class="card-title">Floral Design</h3>
+        <p class="card-description">
+          Bespoke arrangements for bouquets, ceremony arches, and reception décor.
+        </p>
+        <ul class="card-features" aria-label="Floral design features">
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Seasonal blooms</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Custom color palettes</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Sustainable sourcing</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Setup & styling</li>
+        </ul>
+        <button class="card-expand-btn" aria-label="Learn more about Floral Design" data-service="floral" type="button">
+          <span>Learn More</span>
+          <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </button>
+      </article>
+
+    </div><!-- /.services-grid -->
+
+    <!-- Service Detail Modal (Hidden by default) -->
+    <div class="service-modal-overlay" id="serviceModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"
+      hidden>
+      <div class="service-modal">
+
+        <!-- Modal Close Button -->
+        <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close service details" type="button">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+
+        <!-- Modal Content (populated by JS) -->
+        <div class="modal-content">
+          <div class="modal-icon" id="modalIcon"></div>
+          <h3 class="modal-title" id="modalTitle"></h3>
+          <div class="modal-body" id="modalBody"></div>
+
+          <!-- CTA inside modal -->
+          <a href="#contact" class="btn btn-primary modal-cta" id="modalCta">
+            <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+            Inquire About This Service
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+     SECTION 5: PORTFOLIO
+     - Full-width carousel/slider
+     - Slick Slider (jQuery)
+     - Autoplay, pause on hover
+     - Arrows + dots navigation
+============================================ -->
+  <section id="portfolio" class="portfolio-section">
+
+    <!-- Section Header -->
+    <div class="portfolio-header" data-aos="fade-up">
+      <span class="portfolio-badge">
+        <i class="fa-solid fa-images" aria-hidden="true"></i>
+        Our Work
+      </span>
+      <h2 class="portfolio-title">Recent Weddings</h2>
+      <p class="portfolio-subtitle">A glimpse into love stories we've been honored to capture</p>
+    </div>
+
+    <!-- Slider Container -->
+    <div class="portfolio-slider-wrapper" data-aos="fade-up" data-aos-delay="100">
+
+      <!-- Main Slick Slider -->
+      <div class="portfolio-slider" id="portfolioSlider">
+
+        <!-- Slide 1 -->
+        <div class="portfolio-slide">
+          <div class="slide-image-container">
+            <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1200&q=80"
+              alt="Kandy Heritage Wedding - Traditional Sri Lankan ceremony at historic venue" class="slide-image"
+              loading="lazy">
+            <!-- Hover overlay with info -->
+            <div class="slide-overlay">
+              <div class="slide-content">
+                <h3 class="slide-title">Kandy Heritage Wedding</h3>
+                <p class="slide-date">
+                  <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+                  March 2025
+                </p>
+                <div class="slide-tags">
+                  <span class="tag"><i class="fa-solid fa-tree" aria-hidden="true"></i> Outdoor</span>
+                  <span class="tag"><i class="fa-solid fa-landmark" aria-hidden="true"></i> Traditional</span>
+                  <span class="tag"><i class="fa-solid fa-sun" aria-hidden="true"></i> Golden Hour</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="portfolio-slide">
+          <div class="slide-image-container">
+            <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=1200&q=80"
+              alt="Galle Fort Beach Ceremony - Romantic sunset beach wedding in Galle" class="slide-image"
+              loading="lazy">
+            <div class="slide-overlay">
+              <div class="slide-content">
+                <h3 class="slide-title">Galle Fort Beach Ceremony</h3>
+                <p class="slide-date">
+                  <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+                  January 2025
+                </p>
+                <div class="slide-tags">
+                  <span class="tag"><i class="fa-solid fa-umbrella-beach" aria-hidden="true"></i> Beach</span>
+                  <span class="tag"><i class="fa-solid fa-cloud-sun" aria-hidden="true"></i> Sunset</span>
+                  <span class="tag"><i class="fa-solid fa-heart" aria-hidden="true"></i> Intimate</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="portfolio-slide">
+          <div class="slide-image-container">
+            <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=1200&q=80"
+              alt="Colombo Grand Ballroom - Luxury indoor wedding celebration" class="slide-image" loading="lazy">
+            <div class="slide-overlay">
+              <div class="slide-content">
+                <h3 class="slide-title">Colombo Grand Ballroom</h3>
+                <p class="slide-date">
+                  <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+                  December 2024
+                </p>
+                <div class="slide-tags">
+                  <span class="tag"><i class="fa-solid fa-gem" aria-hidden="true"></i> Luxury</span>
+                  <span class="tag"><i class="fa-solid fa-building" aria-hidden="true"></i> Indoor</span>
+                  <span class="tag"><i class="fa-solid fa-masks-theater" aria-hidden="true"></i> Cultural</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="portfolio-slide">
+          <div class="slide-image-container">
+            <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=1200&q=80"
+              alt="Ella Mountain Elopement - Adventure wedding in scenic hill country" class="slide-image"
+              loading="lazy">
+            <div class="slide-overlay">
+              <div class="slide-content">
+                <h3 class="slide-title">Ella Mountain Elopement</h3>
+                <p class="slide-date">
+                  <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+                  February 2025
+                </p>
+                <div class="slide-tags">
+                  <span class="tag"><i class="fa-solid fa-mountain" aria-hidden="true"></i> Adventure</span>
+                  <span class="tag"><i class="fa-solid fa-leaf" aria-hidden="true"></i> Nature</span>
+                  <span class="tag"><i class="fa-solid fa-minus" aria-hidden="true"></i> Minimalist</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /.portfolio-slider -->
+
+      <!-- Custom Navigation Arrows (positioned outside) -->
+      <button class="slider-arrow slider-prev" id="portfolioPrev" aria-label="Previous slide" type="button">
+        <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+      </button>
+      <button class="slider-arrow slider-next" id="portfolioNext" aria-label="Next slide" type="button">
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+      </button>
+
+    </div><!-- /.portfolio-slider-wrapper -->
+
+    <!-- CTA Link -->
+    <div class="portfolio-footer" data-aos="fade-up" data-aos-delay="200">
+      <a href="/portfolio" class="portfolio-link">
+        <span>Explore Full Gallery</span>
+        <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i>
+      </a>
+    </div>
+
+  </section>
+
+  <!-- ============================================
+     SECTION 6: TESTIMONIALS
+     - 3 cards visible on desktop
+     - Slick Slider carousel
+     - Soft blur overlay background
+     - Quote icon decoration
+============================================ -->
+  <section id="testimonials" class="testimonials-section">
+
+    <!-- Background Blur Decoration -->
+    <div class="testimonials-bg-blur" aria-hidden="true"></div>
+
+    <!-- Section Header -->
+    <div class="testimonials-header" data-aos="fade-up">
+      <span class="testimonials-badge">
+        <i class="fa-solid fa-heart" aria-hidden="true"></i>
+        Love Notes
+      </span>
+      <h2 class="testimonials-title">Kind Words from Couples</h2>
+    </div>
+
+    <!-- Testimonials Slider Container -->
+    <div class="testimonials-slider-wrapper" data-aos="fade-up" data-aos-delay="100">
+
+      <!-- Slick Slider -->
+      <div class="testimonials-slider" id="testimonialsSlider">
+
+        <!-- Testimonial 1 -->
+        <div class="testimonial-slide">
+          <div class="testimonial-card">
+            <!-- Large Quote Icon -->
+            <div class="quote-icon" aria-hidden="true">
+              <i class="fa-solid fa-quote-left"></i>
+            </div>
+
+            <!-- Quote Text -->
+            <blockquote class="testimonial-quote">
+              Eternal Essence captured our day exactly as we dreamed — emotional, elegant,
+              and utterly unforgettable. Every photo feels like a piece of art.
+            </blockquote>
+
+            <!-- Author Info -->
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Nimasha - Bride"
+                class="author-avatar" loading="lazy">
+              <div class="author-info">
+                <cite class="author-name">Nimasha & Dilan</cite>
+                <time class="author-date" datetime="2024-11">
+                  <i class="fa-regular fa-calendar-check" aria-hidden="true"></i>
+                  Nov 2024
+                </time>
+              </div>
+            </div>
+
+            <!-- Star Rating -->
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="testimonial-slide">
+          <div class="testimonial-card">
+            <div class="quote-icon" aria-hidden="true">
+              <i class="fa-solid fa-quote-left"></i>
+            </div>
+
+            <blockquote class="testimonial-quote">
+              From makeup to final photos, the entire team was professional, warm,
+              and incredibly talented. Highly recommend!
+            </blockquote>
+
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="Tharini - Bride"
+                class="author-avatar" loading="lazy">
+              <div class="author-info">
+                <cite class="author-name">Tharini & Roshan</cite>
+                <time class="author-date" datetime="2025-02">
+                  <i class="fa-regular fa-calendar-check" aria-hidden="true"></i>
+                  Feb 2025
+                </time>
+              </div>
+            </div>
+
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="testimonial-slide">
+          <div class="testimonial-card">
+            <div class="quote-icon" aria-hidden="true">
+              <i class="fa-solid fa-quote-left"></i>
+            </div>
+
+            <blockquote class="testimonial-quote">
+              They made us feel so comfortable in front of the camera. The candid shots
+              are our absolute favorites — pure joy, perfectly framed.
+            </blockquote>
+
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&q=80" alt="Sachini - Bride"
+                class="author-avatar" loading="lazy">
+              <div class="author-info">
+                <cite class="author-name">Sachini & Kavinda</cite>
+                <time class="author-date" datetime="2025-01">
+                  <i class="fa-regular fa-calendar-check" aria-hidden="true"></i>
+                  Jan 2025
+                </time>
+              </div>
+            </div>
+
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 4 -->
+        <div class="testimonial-slide">
+          <div class="testimonial-card">
+            <div class="quote-icon" aria-hidden="true">
+              <i class="fa-solid fa-quote-left"></i>
+            </div>
+
+            <blockquote class="testimonial-quote">
+              They made us feel so comfortable in front of the camera. The candid shots
+              are our absolute favorites — pure joy, perfectly framed.
+            </blockquote>
+
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&q=80" alt="Sachini - Bride"
+                class="author-avatar" loading="lazy">
+              <div class="author-info">
+                <cite class="author-name">Sachini & Kavinda</cite>
+                <time class="author-date" datetime="2025-01">
+                  <i class="fa-regular fa-calendar-check" aria-hidden="true"></i>
+                  Jan 2025
+                </time>
+              </div>
+            </div>
+
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /.testimonials-slider -->
+
+    </div><!-- /.testimonials-slider-wrapper -->
+
+    <!-- Navigation Dots -->
+    <div class="testimonials-dots-wrapper"></div>
+
+  </section>
+
+  <!-- ============================================
+         SECTIONS WILL BE ADDED HERE IN SUBSEQUENT BUILDS
+    ============================================ -->
+
+  <!-- jQuery (required by Slick Slider) -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <!-- Slick Slider JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js"></script>
+
+  <!-- AOS - Animate On Scroll JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <!-- Custom JavaScript -->
+  <script src="script.js"></script>
+</body>
+
+</html>
